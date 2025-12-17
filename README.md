@@ -2,7 +2,7 @@
 
 A **core banking backend application** built using **Java & Spring Boot**, designed to act as a **central banking and payment service** for multiple client applications such as **UPI apps, flight booking systems, wallets, and fintech platforms**.
 
----
+
 
 ## 🚀 Key Features
 - 👤 User authentication with **JWT security**
@@ -13,7 +13,7 @@ A **core banking backend application** built using **Java & Spring Boot**, desig
 - 🔐 Secured REST APIs
 - 🔗 Easily integrable with external applications
 
----
+
 
 ## 🛠 Tech Stack
 - ☕ Java 17  
@@ -23,7 +23,7 @@ A **core banking backend application** built using **Java & Spring Boot**, desig
 - 🐬 MySQL  
 - 📦 Maven  
 
----
+
 
 ## 📁 Project Structure
 ```
@@ -56,14 +56,14 @@ bank-of-bharat-bob
 │── pom.xml
 ```
 
----
+
 
 ## 🔐 Security (JWT)
 - 🔑 Token-based authentication
 - 🛡 Secured APIs using Spring Security
 - 🔓 Public access only for authentication endpoints
 
----
+
 
 ## 🔗 REST API Endpoints
 
@@ -76,7 +76,7 @@ bank-of-bharat-bob
 ### 🔁 Transaction
 - `POST /api/transactions/transfer` → Transfer funds
 
----
+
 
 ## ⚙️ Setup & Run
 1. 📥 Clone or download the project  
@@ -85,7 +85,7 @@ bank-of-bharat-bob
 4. ▶️ Run `BankOfBharatApplication`  
 5. 🌐 Server runs on `http://localhost:8080`
 
----
+
 
 ## 🧪 Testing
 - 🧰 Use **Postman** for API testing
@@ -93,18 +93,3 @@ bank-of-bharat-bob
 ```
 Authorization: Bearer <TOKEN>
 ```
-
----
-
-## 🌱 Future Enhancements
-- 🧩 Microservices architecture
-- 🚪 API Gateway + Service Discovery
-- 📊 Transaction analytics
-- 📘 Swagger / OpenAPI docs
-- 🐳 Docker & Kubernetes support
-- ⚡ Kafka-based transaction events
-
----
-
-## 📜 License
-📄 **Apache License 2.0**
